@@ -1,0 +1,4 @@
+Question: {question}
+
+Answer in 2–4 sentences. If the supplied information does not contain the answer,
+state that the college office should be contacted.
